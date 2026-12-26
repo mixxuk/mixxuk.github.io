@@ -1,6 +1,6 @@
 {
-  "verifiedAt": "2026-12-24",
-  "note": "2026-12-24 조사: 서울·경기 오프라인 또는 한국에서 참여 가능한 온라인 IT 행사·교육·공모전·개발 동아리를 주최기관 공식 모집요강 및 Devpost·Linkareer 등에서 재확인했습니다. BDAI Vision AI 해커톤은 12/24 23:59 조기마감 공지, CODE:ON·이지로딩 7기 모집, 글로벌 온라인 학생 해커톤 일정을 확인했습니다. 휴학생의 student status, 행사별 상금·지역·필수 대면 장소, 일부 마감 및 신청 상태는 확인 필요로 표시했습니다. 공개 확인 범위이며 모든 공고를 빠짐없이 조사했다고 보장하지 않습니다.",
+  "verifiedAt": "2026-12-26",
+  "note": "2026-12-26 수시 확인: Devpost 신규 해커톤과 기존 일정, 국내 부트캠프·동아리·해커톤 공고를 살폈습니다. 새 온라인 해커톤 2개, HackTheFashion 마감 변경, DF 겨울 기수 종료 및 Superb AI × BDAI 실제 조기 마감 시각을 반영했습니다. HDC랩스 부트캠프의 접수와 기업 채용 혜택을 공식 원문에서 재확인했습니다. 일부 학적·비용은 확인이 필요하며 전체 공고를 재조사한 것은 아닙니다.",
   "items": [
     {
       "id": "oba-run",
@@ -3424,7 +3424,7 @@
         "product"
       ],
       "deadline": "2026-12-24",
-      "deadlineTime": "23:59 KST · 모집 조기 마감 공지",
+      "deadlineTime": "18:00 KST · 주최 측 확정 조기 종료 시각",
       "location": "온라인 개발, 2/27 본선 오프라인 필수 · 개최 도시 확인 필요",
       "mode": "hybrid",
       "summary": "Superb AI 플랫폼으로 산업 현장의 문제를 정의하고 데이터 라벨링·모델 학습·서비스 데모까지 제작하는 Vision AI 해커톤.",
@@ -3432,7 +3432,7 @@
       "team": "개인 또는 최대 4인, 팀원 모두 마감 전에 개별 신청",
       "period": "1/4 온라인 온보딩, 1/10 팀 구성 마감(변경 공지), 1/18 과제·온보딩, 2/14 제출, 2/27 오프라인 발표·시상(장소 미공개)",
       "cost": "무료, Superb AI 플랫폼 및 멘토링 제공",
-      "caution": "접수 마감 1/10에서 12/24 23:59로 조기 마감. 최종 발표 오프라인 장소 미공개라 서울·경기 여부 확인 필요.",
+      "caution": "주최 측 후속 공지에서 12/24 23:59 예정이던 접수가 정원 충족으로 같은 날 18:00에 실제 종료됐음을 확인했습니다. 기존 참가자의 팀 구성 마감은 1/10입니다.",
       "uncertain": true,
       "sources": [
         {
@@ -3448,8 +3448,8 @@
           "url": "https://bdai.co.kr/dashboard/"
         }
       ],
-      "status": "open",
-      "lastVerifiedAt": "2026-12-24"
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-26"
     },
     {
       "id": "frontier26-devpost-2026",
@@ -6202,8 +6202,8 @@
     },
     {
       "category": "club",
-      "status": "open",
-      "lastVerifiedAt": "2026-12-21",
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-26",
       "id": "df-winter-2027",
       "name": "DF(Data First) 2027 겨울 시즌",
       "fields": [
@@ -8534,19 +8534,19 @@
         "web",
         "product"
       ],
-      "deadline": "2027-01-01",
-      "deadlineTime": "07:00 KST · Devpost 헤더 1/1 03:30 IST; 규칙은 08:45 KST로 상충",
+      "deadline": "2027-01-22",
+      "deadlineTime": "08:45 KST (1/21 23:45 UTC) · 등록·제출",
       "summary": "Clothsy AI 가상 의류 체험 API를 활용해 소비자나 소매업체에 유용한 작동하는 웹·앱 서비스를 만든다.",
-      "eligibility": "거주국 성년 이상 개인·팀·법인, 제재 국가 등 제외. 한국 휴학생 가능, 소속·학년·졸업 요건 없음.",
-      "team": "개인·팀·법인, 팀 상한 미기재",
-      "period": "12/1 접수, 12/8~12/31 UTC 제출, 1/1~1/8 심사, 1/31 결과 예정",
+      "eligibility": "거주국 기준 성년 학생 개인·팀. 공식 규칙상 학생 자격이 필요하며 한국 휴학생 인정 여부는 확인 필요.",
+      "team": "개인 또는 학생 팀 · 팀 상한 미공개",
+      "period": "12/1 등록 개시, 12/8 제출 개시 · 1/22 08:45 KST 마감 · 규칙상 1/22~1/29 심사, 1/31 전후 발표",
       "location": "글로벌 온라인(Devpost)",
       "mode": "online",
       "cost": "참가비 무료(구매 불필요), API 비용 확인",
-      "caution": "공식 두 마감 시각이 상충하여 더 이른 시각 표시, 영문 제출·공개 데모 및 테스트 접근 필요. 최종 제출 시간과 해외 방문 의무 여부 확인.",
+      "caution": "공식 규칙과 Devpost 헤더가 연장된 마감에 일치합니다. 신규 무료 API 크레딧 신청은 종료됐습니다. 수상 무관하게 API 연동 테스트 요건과 비용을 확인하세요.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-12-15",
+      "lastVerifiedAt": "2026-12-26",
       "sources": [
         {
           "label": "공식 모집·신청",
@@ -10799,7 +10799,7 @@
       ],
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-26",
       "companyBenefit": "수료생은 HDC랩스 채용 지원 시 가산점. 우수 수료생은 서류전형 면제 대상이며 세부 조건은 변경될 수 있음."
     },
     {
@@ -10862,6 +10862,73 @@
       ],
       "status": "open",
       "lastVerifiedAt": "2026-12-24"
+    },
+    {
+      "id": "global-fintech-innovation-2026",
+      "name": "Global FinTech Innovation Challenge 2026",
+      "category": "hackathon",
+      "fields": [
+        "web",
+        "ai",
+        "product"
+      ],
+      "deadline": "2026-12-27",
+      "deadlineTime": "16:45 KST (12/26 23:45 PST) · 등록·제출",
+      "location": "글로벌 온라인 · Devpost",
+      "mode": "online",
+      "eligibility": "만 13세 이상, 인정 교육기관 재학 중인 학생. 한국 참가 가능 범위이며 휴학생의 재학 인정 여부는 주최 측 확인 필요.",
+      "summary": "금융 접근성, 예산 관리, 금융 교육 등의 문제를 다루는 앱이나 서비스를 만들어 온라인으로 제출합니다.",
+      "team": "개인 또는 팀 · 팀 인원 상한 미공개",
+      "period": "등록 및 작품 제출 12/27 16:45 KST 마감",
+      "cost": "무료 · 우수팀 비현금 상품 및 크레딧",
+      "caution": "마감 임박. 재학 인정과 후원 상품별 이용 조건을 확인하세요.",
+      "companyBenefit": "상위 3팀에 CodeCrafters VIP 6~24개월 및 Formaloo 팀별 크레딧 500달러 제공. 후원사 자격 조건 적용.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "공식 대회·신청",
+          "url": "https://global-fintech-2026.devpost.com/"
+        },
+        {
+          "label": "공식 규칙",
+          "url": "https://global-fintech-2026.devpost.com/rules"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-26"
+    },
+    {
+      "id": "ai-in-finance-investing-2027",
+      "name": "AI in Finance: Investing & Financial Decisions",
+      "category": "hackathon",
+      "fields": [
+        "ai",
+        "web",
+        "product"
+      ],
+      "deadline": "2027-01-11",
+      "deadlineTime": "13:45 KST (1/10 23:45 EST) · 작품 제출",
+      "location": "글로벌 온라인 · Devpost",
+      "mode": "online",
+      "eligibility": "만 14세 이상, 인정 교육기관에 현재 등록된 학생. 한국 참가 가능 범위이며 휴학생의 학생 자격은 주최 측 확인 필요.",
+      "summary": "금융 교육이나 데이터 분석을 돕는 AI 도구를 제작하고 심사위원이 실행할 수 있는 결과물을 제출합니다.",
+      "team": "개인 또는 팀 · 팀 인원 상한 미공개",
+      "period": "2026.12.10 제출 개시 · 2027.01.11 한국시간 마감 · 주최 일정상 1/16 결과 발표",
+      "cost": "무료 · 수상 확인서",
+      "caution": "공개 또는 합성 데이터 사용 권장. 개인 금융정보 없이 구현해야 하며 결과물은 교육용입니다.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "공식 대회·신청",
+          "url": "https://ai-in-finance-investing.devpost.com/"
+        },
+        {
+          "label": "공식 규칙",
+          "url": "https://ai-in-finance-investing.devpost.com/rules"
+        }
+      ],
+      "status": "open",
+      "lastVerifiedAt": "2026-12-26"
     }
   ],
   "updateMode": "scheduled",
@@ -10871,8 +10938,16 @@
     "timeZone": "Asia/Seoul",
     "anchorAt": "2026-11-06T09:00:00+09:00"
   },
-  "lastResearchAt": "2026-12-24T00:21:44Z",
+  "lastResearchAt": "2026-12-26T05:22:40.277Z",
   "updateHistory": [
+    {
+      "date": "2026-12-26",
+      "kind": "research",
+      "summary": "신규 2개 · 일정 변경 1개 · 모집 종료 2개. 글로벌 온라인 해커톤 2개, HackTheFashion 등록·제출 연장, DF 겨울 및 Superb AI × BDAI 모집 종료를 반영했습니다. HDC랩스 부트캠프 공식 모집을 재확인했습니다.",
+      "added": 2,
+      "changed": 1,
+      "closed": 2
+    },
     {
       "date": "2026-12-24",
       "kind": "research",
