@@ -227,9 +227,20 @@ export function isInternship(company) {
   return /인턴|실습|체험형|\bintern(ship)?\b/i.test(company.role+' '+company.eligibility);
 }
 
+export function isGeneralEntry(data,c,today=careerToday()){
+  const entry=c?.generalEntry;
+  if(!entry||!isDate(entry.checked)||entry.checked>today||entry.checked>data.lastResearchDate||
+     entry.role!==c.role||entry.jobUrl!==c.profile?.hiringUrl||!safeLink(entry.jobUrl)||
+     !safeLink(entry.registryUrl)||c.employmentType==='internship'||c.candidate||
+     !['rolling','until-filled','open','dated'].includes(hiringStatus(c,today)))return false;
+  return !!data.registry?.companies?.some(site=>site.companyId===c.id&&
+    site.registryUrl===entry.registryUrl&&site.mmaPosting===false);
+}
+
 export function selectCompanies(data,{view='all',query='',status='',region='',stack='',business='',segment='',hiring='',sort='priority',saved=new Set(),today=careerToday()}={}) {
   const q=query.trim().toLocaleLowerCase();
   const companies=data.companies.filter(c=>
+    (view!=='general'||isGeneralEntry(data,c,today))&&
     (view!=='candidates'||c.candidate)&&(view!=='saved'||saved.has(c.id))&&(view!=='internships'||isInternship(c))&&
     (!business||category(businessLabels,c.profile?.business)===business)&&
     (!segment||category(segmentLabels,c.profile?.segment)===segment)&&(!hiring||hiringStatus(c,today)===hiring)&&

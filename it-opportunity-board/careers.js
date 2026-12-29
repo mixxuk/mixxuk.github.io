@@ -1,4 +1,4 @@
-import {loadCareers,readCareerFeed,isInternship,selectCompanies,careerToday,careerScheduleStatus,nextCareerDeadline,careerStatuses,regionGroups,safeLink,groupCareerCompanies,isOpenBackend,hiringStatus,hiringLabels,businessLabels,segmentLabels} from './career-utils.js';
+import {isGeneralEntry,loadCareers,readCareerFeed,isInternship,selectCompanies,careerToday,careerScheduleStatus,nextCareerDeadline,careerStatuses,regionGroups,safeLink,groupCareerCompanies,isOpenBackend,hiringStatus,hiringLabels,businessLabels,segmentLabels} from './career-utils.js';
 const q=(s,root=document)=>root.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const opt=(v,label,current)=>`<option value="${esc(v)}"${v===current?' selected':''}>${esc(label)}</option>`;
@@ -47,17 +47,19 @@ export function renderCareerPage(){
   if(!data){main.innerHTML=`<div class="empty"><h1>${failed?'채용 자료를 불러오지 못했어요.':'채용 기록을 불러오고 있어요…'}</h1>${failed?'<button class="refresh-data" data-career-refresh>다시 시도</button>':''}</div>`;return;}
   const current=view(),candidates=data.companies.filter(c=>c.candidate).length;
   const interns=current==='internships';
-  const records=interns?data.companies.filter(isInternship):data.companies;
-  const title=interns?'인턴 채용':'산업기능요원 채용';
+  const indirect=current==='general';
   const today=careerToday();
+  const general=data.companies.filter(c=>isGeneralEntry(data,c,today));
+  const records=indirect?general:interns?data.companies.filter(isInternship):data.companies;
+  const title=indirect?'일반채용 후 편입 문의':interns?'인턴 채용':'산업기능요원 채용';
   const backend=records.filter(c=>isOpenBackend(c,today)).length;
   const rolling=records.filter(c=>hiringStatus(c,today)==='rolling').length;
-  const tabs=[['all','회사 목록'],['internships','인턴만 보기'],['registry','병무청 지정업체'],['updates','날짜별 업데이트'],['candidates',`신규 지정 추적 ${candidates}`],['saved',`저장한 회사 ${saved.size}`]];
+  const tabs=[['all','회사 목록'],['general',`일반채용 후 편입 문의 ${general.length}`],['internships','인턴만 보기'],['registry','병무청 지정업체'],['updates','날짜별 업데이트'],['candidates',`신규 지정 추적 ${candidates}`],['saved',`저장한 회사 ${saved.size}`]];
   main.innerHTML=`<nav class="crumb" aria-label="현재 위치"><a href="#/">홈</a><span>/</span><span aria-current="page">${title}</span></nav>
-    <section class="career-heading"><div><h1>${interns?'인턴':'산업기능요원'} <span class="accent">채용 보드</span></h1>
-    <p>${interns?'인턴 모집 기간과 휴학생 지원 조건을 확인하세요. 보충역 편입 여부는 공고마다 달라요.':'언어 제한 없이 백엔드 공고를 먼저 살펴보고, 회사별 신입 지원 조건과 보충역 신규 편입 근거를 확인하세요.'}</p>
+    <section class="career-heading"><div><h1>${indirect?'일반':interns?'인턴':'산업기능요원'} <span class="accent">채용 보드</span></h1>
+    <p>${indirect?'병역지정업체의 일반 채용이에요. 입사 전에 해당 직무로 보충역 신규 편입 신청을 지원하는지 확인하세요.':interns?'인턴 모집 기간과 휴학생 지원 조건을 확인하세요. 보충역 편입 여부는 공고마다 달라요.':'언어 제한 없이 백엔드 공고를 먼저 살펴보고, 회사별 신입 지원 조건과 보충역 신규 편입 근거를 확인하세요.'}</p>
     <div class="scope-tags"><span>서울 · 판교 · 용인 · 수원 · 화성</span><span>부산권 · 대구권</span></div></div>
-    <aside class="career-summary"><strong>${records.length}<small>개 회사 기록</small></strong><p>${interns?'인턴 공고 · 재공고 감시 포함':'재공고 감시 · 신규 지정 추적 포함'}</p>
+    <aside class="career-summary"><strong>${records.length}<small>개 회사 기록</small></strong><p>${indirect?'일반 채용 기준 · 편입 미확정':interns?'인턴 공고 · 재공고 감시 포함':'재공고 감시 · 신규 지정 추적 포함'}</p>
     <div><span>백엔드 접수 확인 <b>${backend}</b></span><span>상시채용 <b>${rolling}</b></span></div><small>마지막 조사 ${esc(data.lastResearchDate)}</small></aside></section>
     <nav class="career-tabs" aria-label="채용 보기">${tabs.map(([k,label])=>`<a href="#/careers${k==='all'?'':'/'+k}" class="${current===k?'selected':''}"${current===k?' aria-current="page"':''}>${label}</a>`).join('')}</nav><div id="career-content"></div>`;
   if(current==='updates')renderHistory();
@@ -69,12 +71,12 @@ function selectFilter(key,label,options){
 }
 function renderCompanies(current){
   const researchDate=esc(data.lastResearchDate);
-  const title={saved:'저장한 회사',candidates:'신규 지정 추적',internships:'인턴만 보기',all:'채용 중인 회사 찾기'}[current]||'회사 목록';
+  const title={general:'일반채용 후 편입 문의',saved:'저장한 회사',candidates:'신규 지정 추적',internships:'인턴만 보기',all:'채용 중인 회사 찾기'}[current]||'회사 목록';
   const statusOptions=[['','전체 상태'],...careerStatuses.map(s=>[s,s])];
   const regions=['서울','판교','용인','수원','화성',...Object.keys(regionGroups)];
   q('#career-content').innerHTML=`
     ${current==='candidates'?'<div class="notice"><span>ⓘ</span><span>신규 지정 절차를 추적한 사업장이에요. 회사별 최종 선정 결과와 시행일, 신규 편입 수용 여부는 개별 기록에서 확인하세요.</span></div>':''}
-    <div class="career-list-intro"><div><h2>${title}</h2><p>${current==='internships'?'인턴·실습·체험형·전환형 공고만 표시해요. 산업기능요원 편입 여부는 별도 확인이 필요해요.':'스타트업은 각 그룹 안에서 최근 공개된 투자 라운드가 높은 순으로 보여요.'}</p></div>
+    <div class="career-list-intro"><div><h2>${title}</h2><p>${current==='general'?`명부 기준 ${esc(data.registry?.asOf)} · 별도 산업기능요원 공고를 찾지 못한 곳이에요. 표시된 접수 상태는 일반직 기준이에요.`:current==='internships'?'인턴·실습·체험형·전환형 공고만 표시해요. 산업기능요원 편입 여부는 별도 확인이 필요해요.':'스타트업은 각 그룹 안에서 최근 공개된 투자 라운드가 높은 순으로 보여요.'}</p></div>
     <details class="career-legend"><summary>분류 · 조사 범위</summary>
     <dl><dt>Product-driven · SI/SM</dt><dd>해당 직무에서 자체 제품을 개발·운영하는지, 고객사 시스템을 구축·운영하는지에 따라 분류해요.</dd>
     <dt>빅테크 · 스타트업 · 그 외</dt><dd>대규모 기술 플랫폼 운영사는 빅테크로, 기업 소개나 기업 자료에서 스타트업으로 확인된 회사는 스타트업으로 표시해요. 근거가 부족한 회사는 분류 확인 중으로 남겨요.</dd>
@@ -139,14 +141,23 @@ function hiringLabel(c,today){
   const state=hiringStatus(c,today);
   return `<span class="career-hiring-label${state==='rolling'?' rolling':''}">${esc(hiringLabels[state])}</span>`;
 }
+function entryBadge(c,today){
+  return isGeneralEntry(data,c,today)?'<span class="entry-badge">일반채용 · 편입 문의</span>':'';
+}
+function entryNote(c,today){
+  if(!isGeneralEntry(data,c,today))return '';
+  const entry=c.generalEntry;
+  return `<div class="entry-note"><strong>보충역 신규 편입 미확정</strong> ${esc(entry.question)}
+    <small>${href(entry.registryUrl,'지정업체')} ${esc(data.registry.asOf)} · ${href(entry.jobUrl,'일반 공고')} ${esc(entry.checked)}</small></div>`;
+}
 function companyCard(c,today,latest){
   const state=hiringStatus(c,today),profile=c.profile||{};
   const next=filters.sort==='deadline'?nextCareerDeadline(c,today):null;
-  return `<article class="career-card${state==='rolling'?' career-rolling':''}">
-    <div class="card-top">${isInternship(c)?'<span class="pill">인턴</span>':''}${hiringLabel(c,today)}${badge(c)}${c.candidate?'<span class="pill">신규 지정 추적</span>':''}</div>
+  return `<article class="career-card${isGeneralEntry(data,c,today)?' general-entry':''}${state==='rolling'?' career-rolling':''}">
+    <div class="card-top">${entryBadge(c,today)}${isInternship(c)?'<span class="pill">인턴</span>':''}${hiringLabel(c,today)}${badge(c)}${c.candidate?'<span class="pill">신규 지정 추적</span>':''}</div>
     <button class="save-btn" data-career-save="${c.id}" aria-label="${esc(c.name)} ${saved.has(c.id)?'저장 해제':'저장'}" aria-pressed="${saved.has(c.id)}">${saved.has(c.id)?'★':'☆'}</button>
     <h5><button class="card-title" data-career-open="${c.id}">${esc(c.name)}</button></h5>
-    <p class="career-role">${esc(c.role)}</p>
+    <p class="career-role">${esc(c.role)}</p>${entryNote(c,today)}
     <dl class="career-card-facts">
     ${profileRows(profile)}
     <div><dt>신입 지원 조건</dt><dd>${esc(c.eligibility)}</dd></div>
@@ -161,7 +172,7 @@ function companyCard(c,today,latest){
 function renderCompanyList(current=view()){
   const today=careerToday(),list=selectCompanies(data,{...filters,view:current,saved,today});
   const sections=groupCareerCompanies(list,today,filters.sort);
-  q('#career-result-count').innerHTML=`<strong>${list.length}개</strong> 회사 · ${current==='internships'?'인턴 기록 '+data.companies.filter(isInternship).length:'전체 기록 '+data.companies.length}개`;
+  q('#career-result-count').innerHTML=`<strong>${list.length}개</strong> 회사 · ${current==='general'?'편입 문의 후보 '+data.companies.filter(c=>isGeneralEntry(data,c,today)).length:current==='internships'?'인턴 기록 '+data.companies.filter(isInternship).length:'전체 기록 '+data.companies.length}개`;
   const latest=new Map(data.events.filter(e=>e.date===data.lastResearchDate).map(e=>[e.companyId,e]));
   q('#career-results').innerHTML=sections.map(section=>`<section class="career-role-section">
     <header><h2>${section.backend?'접수 확인된 백엔드 채용':'그 밖의 직무 · 추적 중인 회사'}</h2><span>${section.count}개</span></header>
@@ -213,7 +224,7 @@ function renderRegistryList(){
   q('#registry-count').textContent=sites.length?`${sites.length}개 사업장 중 ${start+1}–${Math.min(start+pageSize,sites.length)}번째`:'검색 결과 0개';
   const detail=(c)=>companies.has(c.companyId)?`<button class="detail-btn" data-career-open="${esc(c.companyId)}">회사 기록 보기 ↗</button>`:'';
   const listing=sites.slice(start,start+pageSize).map(c=>`<li>
-    <div class="registry-company"><strong>${esc(c.name)}</strong><span>${esc(c.address)}</span><span>${esc([c.sector,c.product].filter(Boolean).join(' · '))}</span>${profileFacts(companies.get(c.companyId)?.profile).map(([label,value])=>`<span>${label} · ${value}</span>`).join('')}</div>
+    <div class="registry-company"><strong>${esc(c.name)}</strong>${entryBadge(companies.get(c.companyId))}<span>${esc(c.address)}</span><span>${esc([c.sector,c.product].filter(Boolean).join(' · '))}</span>${profileFacts(companies.get(c.companyId)?.profile).map(([label,value])=>`<span>${label} · ${value}</span>`).join('')}</div>
     <div class="registry-checks"><span>${c.supplementaryAvailable?'보충역 배정 필터 일치':'보충역 배정 필터 미포함'}</span>
     <span>${c.mmaPosting?'배정 · 공고 필터 동시 일치':'배정 · 공고 필터 동시 일치 외'}</span></div>
     <div class="registry-source"><span>${esc(c.lookupStatus||'개별 채용 확인 전')}</span>
@@ -251,7 +262,7 @@ function openCompany(id){
   const hiring=`<div class="detail-item full"><dt>접수 확인</dt><dd>${hiringLabel(c,careerToday())}
     ${profile.hiringChecked?`<small>${esc(profile.hiringChecked)} 확인</small>`:''} ${href(profile.hiringUrl,'모집 근거','career-inline-source')}</dd></div>`;
   const history=data.events.filter(e=>e.companyId===id).sort((a,b)=>b.date.localeCompare(a.date));
-  q('#detail-body').innerHTML=`<div class="detail-content"><div class="detail-top"><div class="card-top">${badge(c)}${c.candidate?'<span class="pill">신규 지정 추적</span>':''}</div><button class="close-btn" data-close aria-label="회사 상세 닫기" autofocus>×</button></div><h2 id="detail-title">${esc(c.name)}</h2><p class="detail-summary">${esc(c.role)}</p><div class="notice career-detail-notice">회사 원문 확인일 <strong>${esc(c.checked)}</strong> · 현재 접수와 편입 조건은 지원 전 다시 확인하세요.</div><dl class="detail-grid">${classification}${salary}${hiring}${row('실제 근무지',c.region)}${row('직무 · 기술',c.stack)}${row('신입 · 학력 · 휴학생 조건',c.eligibility)}${row('병역지정 · 보충역 신규 편입',c.military)}${row('플랫폼별 모집 상태 · 마감',c.deadline)}${row('걸림돌 · 확인할 내용',c.note)}</dl><div class="detail-actions"><button class="detail-save" data-career-save="${c.id}" aria-pressed="${saved.has(c.id)}">${saved.has(c.id)?'★ 저장됨':'☆ 회사 저장하기'}</button></div><h3 class="career-source-title">공고와 근거 원문</h3><div class="career-source-links">${c.links.map(s=>href(s.url,s.label)).join('')||'<p>기존 기록에 직접 링크가 없어요. 확인된 링크만 표시합니다.</p>'}</div>${history.length?`<details class="career-company-history"><summary>이 회사의 변경 이력 · ${history.length}건</summary>${history.map(e=>`<div><strong>${esc(e.date)} · ${esc(e.type)}</strong><p>${esc(e.title)}</p><p>이전: ${esc(e.before)}<br>변경 후: ${esc(e.after)}<br>다음 행동: ${esc(e.action)}</p>${href(e.url,e.sourceLabel||'출처','text-link')}</div>`).join('')}</details>`:''}<p class="detail-foot">자료를 다시 불러와도 원문 확인일은 바뀌지 않아요.<br>지원 검토·조건 확인은 합격이나 편입 가능 확정을 의미하지 않아요.</p></div>`;
+  q('#detail-body').innerHTML=`<div class="detail-content"><div class="detail-top"><div class="card-top">${entryBadge(c)}${badge(c)}${c.candidate?'<span class="pill">신규 지정 추적</span>':''}</div><button class="close-btn" data-close aria-label="회사 상세 닫기" autofocus>×</button></div><h2 id="detail-title">${esc(c.name)}</h2><p class="detail-summary">${esc(c.role)}</p>${entryNote(c)}<div class="notice career-detail-notice">회사 원문 확인일 <strong>${esc(c.checked)}</strong> · 현재 접수와 편입 조건은 지원 전 다시 확인하세요.</div><dl class="detail-grid">${classification}${salary}${hiring}${row('실제 근무지',c.region)}${row('직무 · 기술',c.stack)}${row('신입 · 학력 · 휴학생 조건',c.eligibility)}${row('병역지정 · 보충역 신규 편입',c.military)}${row('플랫폼별 모집 상태 · 마감',c.deadline)}${row('걸림돌 · 확인할 내용',c.note)}</dl><div class="detail-actions"><button class="detail-save" data-career-save="${c.id}" aria-pressed="${saved.has(c.id)}">${saved.has(c.id)?'★ 저장됨':'☆ 회사 저장하기'}</button></div><h3 class="career-source-title">공고와 근거 원문</h3><div class="career-source-links">${c.links.map(s=>href(s.url,s.label)).join('')||'<p>기존 기록에 직접 링크가 없어요. 확인된 링크만 표시합니다.</p>'}</div>${history.length?`<details class="career-company-history"><summary>이 회사의 변경 이력 · ${history.length}건</summary>${history.map(e=>`<div><strong>${esc(e.date)} · ${esc(e.type)}</strong><p>${esc(e.title)}</p><p>이전: ${esc(e.before)}<br>변경 후: ${esc(e.after)}<br>다음 행동: ${esc(e.action)}</p>${href(e.url,e.sourceLabel||'출처','text-link')}</div>`).join('')}</details>`:''}<p class="detail-foot">자료를 다시 불러와도 원문 확인일은 바뀌지 않아요.<br>지원 검토·조건 확인은 합격이나 편입 가능 확정을 의미하지 않아요.</p></div>`;
   const dialog=q('#detail');if(!dialog.open)dialog.showModal();dialog.scrollTop=0;
 }
 function saveCompany(id){

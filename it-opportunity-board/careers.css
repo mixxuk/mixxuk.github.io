@@ -95,3 +95,14 @@
   .career-registry-summary div { flex: 1; }
   .career-registry-summary strong { font-size: 19px; }
 }
+
+.career-card.general-entry {background:#faf7ff;border:1px solid #bda5e2;border-left:5px solid #7544ae}
+.career-card.general-entry.career-rolling {border-top:4px solid #00766b}
+.entry-badge,.career-tabs a[href="#/careers/general"] {background:#eee5fc;color:#562c8c}
+.career-tabs a[href="#/careers/general"].selected {background:#603394;color:white}
+.entry-badge {display:inline-block;max-width:100%;width:fit-content;padding:5px 9px;border-radius:8px;font-size:12px;font-weight:750;line-height:1.4}
+.general-entry .card-top {display:flex;flex-wrap:wrap;gap:6px}
+.entry-note {font-size:13px;line-height:1.65;color:#442367;background:#efe7fb;padding:12px 14px;border-radius:10px;margin:10px 0;overflow-wrap:anywhere}
+.entry-note strong,.entry-note small {display:block}
+.entry-note small {margin-top:5px;font-size:11px}
+.entry-note a {color:inherit;text-decoration:underline}

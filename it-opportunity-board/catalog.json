@@ -1,6 +1,6 @@
 {
-  "verifiedAt": "2026-12-26",
-  "note": "2026-12-26 수시 확인: Devpost 신규 해커톤과 기존 일정, 국내 부트캠프·동아리·해커톤 공고를 살폈습니다. 새 온라인 해커톤 2개, HackTheFashion 마감 변경, DF 겨울 기수 종료 및 Superb AI × BDAI 실제 조기 마감 시각을 반영했습니다. HDC랩스 부트캠프의 접수와 기업 채용 혜택을 공식 원문에서 재확인했습니다. 일부 학적·비용은 확인이 필요하며 전체 공고를 재조사한 것은 아닙니다.",
+  "verifiedAt": "2026-12-28",
+  "note": "2026-12-28 기준 서울·경기·국내 온라인 대상. 주최사 모집 페이지, 대학 공지, Devpost·itch.io·데이콘·AIFactory·링커리어·위비티·씽굿·온오프믹스·DEV EVENT의 최신 공고를 비교했습니다. 주요 동아리는 차기 기수 정식 공고를 추적 중입니다. 코드 크루는 1/2·1/8 마감 표기가 달라 확인 필요하며, GGJ27 HACK:ON 온라인과 일부 상시 모집 동아리는 신청 마감 날짜가 미공개입니다. 일부 카드·학적·필수 대면 조건과 공식 페이지의 접수 폼은 확인이 필요합니다.",
   "items": [
     {
       "id": "oba-run",
@@ -1186,7 +1186,7 @@
         }
       ],
       "lastVerifiedAt": "2026-12-21",
-      "status": "open"
+      "status": "closed"
     },
     {
       "deadlineTime": "07:00 KST (11/7 17:00 EST)",
@@ -1649,7 +1649,7 @@
       ]
     },
     {
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-15",
       "uncertain": true,
       "category": "hackathon",
@@ -1952,7 +1952,7 @@
           "url": "https://genhacks-open.devpost.com/details/dates"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-24"
     },
     {
@@ -1963,8 +1963,8 @@
         "web",
         "cloud"
       ],
-      "deadline": "2026-12-24",
-      "deadlineTime": "마감 시각 미공개 · 정원 충족 시 조기마감",
+      "deadline": "2027-01-03",
+      "deadlineTime": "마감 시각 미공개(KST) · 공식 과정 페이지, 선착순",
       "location": "한국 내 실시간 온라인",
       "mode": "online",
       "eligibility": "국민내일배움카드 발급 및 KDT 참여 가능자, 전일 출석 가능자. 특정 대학·거주지·학년·졸업예정·연령 조건은 과정 페이지에 별도 명시 없음. 휴학생·잔여학기는 교육기관/고용센터 심사 확인 필요.",
@@ -1972,16 +1972,20 @@
       "team": "개인 지원 · 교육 중 프로젝트 팀 인원 미공개",
       "period": "2026.12.29–2027.07.28 · 평일 09:00–19:00, 일부 토요일 일정 확인",
       "cost": "국민내일배움카드 필수 · 자부담 60만원(개인별 최종액 확인)",
-      "caution": "12/29 개강 기수로 이전 11월 기수와 별도 등록. 휴학생·잔여학기·카드 지원 횟수 및 전일 출석 조건 확인 필요. 해외 체류 중 수강 불가 안내. ",
+      "caution": "공식 페이지는 12/29 개강 후 1/3까지 선착순 접수로 표시합니다. 개강 후 등록·보강 가능 여부와 휴학생 카드 발급·전일 출석 조건은 확인 필요.",
       "uncertain": true,
       "sources": [
         {
           "label": "공식 최신 모집·FAQ",
           "url": "https://sprint.codeit.kr/track/fullstack"
+        },
+        {
+          "label": "12/29 개강 공식 지원 페이지",
+          "url": "https://sprint.codeit.kr/admissions/760"
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "codeit-ai-20261229",
@@ -1991,8 +1995,8 @@
         "ai",
         "web"
       ],
-      "deadline": "2026-12-24",
-      "deadlineTime": "마감 시각 미공개 · 정원 충족 시 조기마감",
+      "deadline": "2027-01-03",
+      "deadlineTime": "마감 시각 미공개(KST) · 공식 과정 페이지, 선착순",
       "location": "한국 내 실시간 온라인",
       "mode": "online",
       "eligibility": "국민내일배움카드 발급 및 KDT 참여 가능자, 전일 출석 가능자. 특정 대학·거주지·학년·졸업예정·연령 조건은 과정 페이지에 별도 명시 없음. 휴학생·잔여학기는 교육기관/고용센터 심사 확인 필요.",
@@ -2000,7 +2004,7 @@
       "team": "개인 지원 · 교육 중 프로젝트 팀 인원 미공개",
       "period": "2026.12.29–2027.07.27 · 평일 09:00–19:00, 일부 토요일 일정 확인",
       "cost": "국민내일배움카드 필수 · 자부담 60만원(개인별 최종액 확인)",
-      "caution": "12/29 개강 기수로 이전 11월 기수와 별도 등록. 휴학생·잔여학기·카드 지원 횟수 및 전일 출석 조건 확인 필요. 해외 체류 중 수강 불가 안내. ",
+      "caution": "공식 페이지는 12/29 개강 후 1/3까지 선착순 접수로 표시합니다. 개강 후 등록·보강 가능 여부와 휴학생 카드 발급·전일 출석 조건은 확인 필요.",
       "uncertain": true,
       "sources": [
         {
@@ -2009,7 +2013,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "codeit-data-20261229",
@@ -2019,8 +2023,8 @@
         "ai",
         "product"
       ],
-      "deadline": "2026-12-24",
-      "deadlineTime": "마감 시각 미공개 · 정원 충족 시 조기마감",
+      "deadline": "2027-01-03",
+      "deadlineTime": "마감 시각 미공개(KST) · 공식 과정 페이지, 선착순",
       "location": "한국 내 실시간 온라인",
       "mode": "online",
       "eligibility": "국민내일배움카드 발급 및 KDT 참여 가능자, 전일 출석 가능자. 특정 대학·거주지·학년·졸업예정·연령 조건은 과정 페이지에 별도 명시 없음. 휴학생·잔여학기는 교육기관/고용센터 심사 확인 필요.",
@@ -2028,7 +2032,7 @@
       "team": "개인 지원 · 교육 중 프로젝트 팀 인원 미공개",
       "period": "2026.12.29–2027.07.27 · 평일 09:00–19:00, 일부 토요일 일정 확인",
       "cost": "국민내일배움카드 필수 · 자부담 60만원(개인별 최종액 확인)",
-      "caution": "12/29 개강 기수로 이전 11월 기수와 별도 등록. 휴학생·잔여학기·카드 지원 횟수 및 전일 출석 조건 확인 필요. 해외 체류 중 수강 불가 안내. ",
+      "caution": "공식 페이지는 12/29 개강 후 1/3까지 선착순 접수로 표시합니다. 개강 후 등록·보강 가능 여부와 휴학생 카드 발급·전일 출석 조건은 확인 필요.",
       "uncertain": true,
       "sources": [
         {
@@ -2037,7 +2041,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "codeit-design-20261229",
@@ -2047,8 +2051,8 @@
         "product",
         "ai"
       ],
-      "deadline": "2026-12-24",
-      "deadlineTime": "마감 시각 미공개 · 정원 충족 시 조기마감",
+      "deadline": "2027-01-03",
+      "deadlineTime": "마감 시각 미공개(KST) · 공식 과정 페이지, 선착순",
       "location": "한국 내 실시간 온라인",
       "mode": "online",
       "eligibility": "국민내일배움카드 발급 및 KDT 참여 가능자, 전일 출석 가능자. 특정 대학·거주지·학년·졸업예정·연령 조건은 과정 페이지에 별도 명시 없음. 휴학생·잔여학기는 교육기관/고용센터 심사 확인 필요.",
@@ -2056,7 +2060,7 @@
       "team": "개인 지원 · 교육 중 프로젝트 팀 인원 미공개",
       "period": "2026.12.29–2027.07.26 · 평일 09:00–19:00, 일부 토요일 일정 확인",
       "cost": "국민내일배움카드 필수 · 자부담 60만원(개인별 최종액 확인)",
-      "caution": "12/29 개강 기수로 이전 11월 기수와 별도 등록. 휴학생·잔여학기·카드 지원 횟수 및 전일 출석 조건 확인 필요. 해외 체류 중 수강 불가 안내. ",
+      "caution": "공식 페이지는 12/29 개강 후 1/3까지 선착순 접수로 표시합니다. 개강 후 등록·보강 가능 여부와 휴학생 카드 발급·전일 출석 조건은 확인 필요.",
       "uncertain": true,
       "sources": [
         {
@@ -2065,7 +2069,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "codeit-founder-20261229",
@@ -2093,7 +2097,7 @@
           "url": "https://sprint.codeit.kr/track/it-founder"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21"
     },
     {
@@ -2120,7 +2124,7 @@
           "url": "https://sprint.codeit.kr/track/frontend-advanced"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21"
     },
     {
@@ -2680,7 +2684,7 @@
       ]
     },
     {
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-15",
       "id": "arbiter-hacks-v1-2026",
       "name": "ArbiterHacks V1",
@@ -3027,7 +3031,7 @@
           "label": "현재 보완 모집 일정"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21"
     },
     {
@@ -3484,7 +3488,7 @@
           "url": "https://frontier26.devpost.com/details/dates"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-15"
     },
     {
@@ -3521,7 +3525,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-15"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "cosmo-hacks-2026",
@@ -3554,7 +3558,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-24"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "likelion-java-spring-29-2026",
@@ -3604,8 +3608,8 @@
         "web",
         "cloud"
       ],
-      "deadline": "2026-12-24",
-      "deadlineTime": "마감 시각 미공개(KST) · 선착순 조기 마감 가능",
+      "deadline": "2027-01-03",
+      "deadlineTime": "마감 시각 미공개(KST) · 공식 과정 페이지, 선착순",
       "location": "실시간 온라인",
       "mode": "online",
       "summary": "Java·Spring Boot·REST API·데이터베이스·AWS를 실습하고 여러 단계의 백엔드 팀 프로젝트를 진행합니다.",
@@ -3613,7 +3617,7 @@
       "team": "개인 지원, 과정 내 팀 프로젝트",
       "period": "2026.12.29~2027.07.27, 평일 09:00~19:00",
       "cost": "KDT·국민내일배움카드 필요. 공식 일반 자부담 60만 원, 면제 조건은 개인별 확인.",
-      "caution": "휴학 중 전일 출석 및 실제 카드 발급·수강 자격 확인 필요.",
+      "caution": "공식 페이지는 12/29 개강 후 1/3까지 선착순 접수로 표시합니다. 개강 후 등록·보강 가능 여부와 휴학생 카드 발급·전일 출석 조건은 확인 필요.",
       "uncertain": true,
       "sources": [
         {
@@ -3626,7 +3630,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "likelion-aws-cloud-10-2026",
@@ -3662,7 +3666,7 @@
           "url": "https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21"
     },
     {
@@ -3930,7 +3934,7 @@
           "url": "https://sesac.seoul.kr/sesac/board/B000000016/postDetailFormLoad.do?cPage=1&pstSn=6521&searchCampusSeCd=&searchPostCn=&searchPostNm="
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21"
     },
     {
@@ -4655,7 +4659,7 @@
         }
       ],
       "caution": "별도 등록 최종 시각과 경품 수령 요건 확인 필요.",
-      "status": "open",
+      "status": "closed",
       "uncertain": true,
       "lastVerifiedAt": "2026-12-21"
     },
@@ -4832,7 +4836,7 @@
         }
       ],
       "caution": "공식 과정 상세 접근 제한, 운영기관 등록 모집 공고 기준 일정 유지. 휴학생과 단기심화 과정의 사전역량·KDT 조건 확인 필요.",
-      "status": "open",
+      "status": "closed",
       "uncertain": true,
       "lastVerifiedAt": "2026-12-21"
     },
@@ -5263,7 +5267,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-15"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "estcamp-front-20-2026",
@@ -5302,7 +5306,7 @@
           "url": "https://onoffmix.com/event/355007"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21"
     },
     {
@@ -5438,7 +5442,7 @@
           "url": "https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21"
     },
     {
@@ -5807,7 +5811,7 @@
       "period": "2026.12.29~2027.06.30, 평일 09:30~18:30, 960시간",
       "cost": "수강료 0원(정부지원 17,424,000원 공고 기준). 국민내일배움카드 필요. 개인별 자부담 확인.",
       "summary": "서버·네트워크, GPU 인프라, 데이터센터 운영을 배워 팀 실무 프로젝트를 완성하는 과정이다.",
-      "caution": "공식 페이지의 전체 마감 시각 미공개. 온오프믹스 채널별 기한 상이(12/9·12/28), 조기 마감 가능. 휴학생 카드 및 대면 출석 확인.",
+      "caution": "주최사 공식 페이지에서 2회차 모집 마감을 명시했습니다. 3회차는 2027년 5월 예정이며 정확한 접수 일정은 미공개입니다.",
       "uncertain": true,
       "sources": [
         {
@@ -5827,8 +5831,8 @@
           "url": "https://onoffmix.com/event/354414"
         }
       ],
-      "status": "open",
-      "lastVerifiedAt": "2026-12-21"
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "sunnyhacks-jan-2027",
@@ -5898,7 +5902,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "slay-hacks-2026",
@@ -5930,7 +5934,7 @@
           "url": "https://slayy-hacks.devpost.com/details/dates"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-15"
     },
     {
@@ -5964,7 +5968,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-15"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "seonbom-ai-expo-1-2026",
@@ -6011,16 +6015,16 @@
         "ai",
         "product"
       ],
-      "deadline": "2026-12-28",
-      "deadlineTime": "23:59 KST · 보완 공고 기준, 공식 FAQ는 날짜 표기",
+      "deadline": "2027-01-31",
+      "deadlineTime": "24:00 KST · 공식 FAQ, 2/1 00:00 도달 시 마감",
       "location": "온라인 YouTube 공개 영상 제출, 시상식 장소 추후 안내",
       "mode": "online",
-      "eligibility": "국내외 개인·팀. 만 19세 이상은 일반부로 지원하므로 성인 휴학생 가능. 학교·학년·졸업 제한 없음. 성인과 미성년자 혼합 팀 불가.",
+      "eligibility": "국내외 개인·팀, 만 19세 이상 일반부·만 19세 미만 학생부. 학교·학적·졸업 조건이 없어 성인 휴학생은 일반부 가능. 성인과 미성년자는 같은 팀으로 구성 불가.",
       "team": "개인 또는 팀, 팀 상한 확인 필요",
-      "period": "9/21~12/28 접수, 2027/1/4~11 심사, 1/18 예선 결과, 1/30 시상",
+      "period": "2026.09.21~2027.01.31 접수, 2/5 대중평가 마감, 2/18 예선 발표, 2/27 시상·본선 발표",
       "cost": "참가비 공식 안내에서 확인 필요",
       "summary": "AI 기술을 활용한 뮤직비디오를 만들어 공개 YouTube 영상으로 접수하는 글로벌 창작대회다.",
-      "caution": "공식 페이지 참가신청 버튼은 남아 있으나 D-0 표시 및 접수 마감 본문 재확인 제한. 보완 공고 12/28 23:59 유지, 실제 접수 여부와 지역·필참 및 시간 확인 필요.",
+      "caution": "공식 FAQ가 1/31 자정 마감을 명시합니다. 2/27 시상식·본선 발표 장소와 참석 요건은 확인 필요.",
       "uncertain": true,
       "sources": [
         {
@@ -6037,7 +6041,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "sesac-yangcheon-ai-pm-3-2026",
@@ -6241,7 +6245,7 @@
     },
     {
       "category": "club",
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21",
       "id": "tobigs-27-2026",
       "name": "투빅스(TOBIG’s) 27기",
@@ -6501,7 +6505,7 @@
       ]
     },
     {
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-28",
       "status": "open",
       "uncertain": true,
       "id": "newtake-ai-video-2027",
@@ -6645,7 +6649,7 @@
     },
     {
       "lastVerifiedAt": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "uncertain": true,
       "id": "langchain-personal-agent-2026",
       "name": "2026 LangChain Personal Agent Hackathon",
@@ -6821,7 +6825,7 @@
     },
     {
       "lastVerifiedAt": "2026-12-21",
-      "status": "open",
+      "status": "closed",
       "uncertain": true,
       "id": "voda-ai-data-2-2026",
       "name": "VODA AI·데이터분석 2기",
@@ -6852,7 +6856,7 @@
       ]
     },
     {
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-28",
       "status": "open",
       "uncertain": true,
       "id": "df-ml-winter-2027",
@@ -6870,7 +6874,7 @@
       "location": "서울 강남 스터디룸·서울 대학 강의실, 팀 활동 온오프 자율",
       "mode": "hybrid",
       "cost": "10만원+교재비, 내일배움카드 조건 언급 없음",
-      "caution": "서류 심사 후 1/4 결과 예정. DF 정규 활동 동시 참여 불가, 중복 지원 시 12/23까지 두 지원서 제출.",
+      "caution": "정규 동아리 신입 모집은 종료됐습니다. 모집 본문은 단기 과정 1/2 23:59까지 접수로 안내합니다. 같은 페이지의 숨김 상태 문구가 함께 검색돼 지원 폼 실제 접수 여부는 확인 필요합니다.",
       "sources": [
         {
           "url": "https://www.dfisdatafirst.com/apply.html",
@@ -6936,7 +6940,7 @@
       "caution": "무료 참가. 영문 제출·음성 데모·공개 저장소 요구. 한국 참가 제외 조항 없음.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-12-24",
+      "lastVerifiedAt": "2026-12-28",
       "sources": [
         {
           "label": "공식 모집·신청",
@@ -6969,7 +6973,7 @@
       "caution": "온라인 글로벌 대회, 해외 방문 의무 없음. 공개 저장소·데모 및 JetBrains 사용 설명 필요.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-12-24",
+      "lastVerifiedAt": "2026-12-28",
       "sources": [
         {
           "label": "공식 모집·신청",
@@ -7038,8 +7042,8 @@
       "cost": "무료",
       "caution": "전 과정 무료·온라인. 한국은 제외국이 아니며 필수 해외 방문 없음.",
       "uncertain": true,
-      "status": "open",
-      "lastVerifiedAt": "2026-12-24",
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-28",
       "sources": [
         {
           "label": "공식 모집·신청",
@@ -7109,7 +7113,7 @@
       "caution": "12/31 현지 제출 마감으로 변경. 별도 등록 최종 시각 확인 필요. 대회 중 개발한 소스·시연 영상·실제 배포 링크 제출.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-12-18",
+      "lastVerifiedAt": "2026-12-28",
       "sources": [
         {
           "label": "공식 모집·신청",
@@ -7241,7 +7245,7 @@
       "caution": "참가 등록 가능, 제출 2/14 시작. 상세 규정은 시작 한 달 전 공개.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-28",
       "sources": [
         {
           "label": "공식 모집·신청",
@@ -7305,7 +7309,7 @@
       "cost": "직전 기수 학기당 5만원, 현 회비 확인 필요",
       "caution": "12/23 서류→데이터 과제·12/26~28 면접→12/29 결과→1/6 OT 필수. 최신 휴학생 자격 및 회비 확인.",
       "uncertain": true,
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21",
       "sources": [
         {
@@ -7343,7 +7347,7 @@
       "location": "전 과정 온라인",
       "mode": "online",
       "cost": "무료, 총상금 200만원",
-      "caution": "영어 콘텐츠 필요, 외부 접수 페이지 동적 본문 접근 제한.",
+      "caution": "영어 콘텐츠 필요, 외부 접수 페이지 동적 본문 접근 제한. 이번 확인에서는 주최 페이지를 열지 못했습니다. 기존 모집 시각과 참가 조건은 운영기관 게시물에서 확인 필요.",
       "uncertain": true,
       "status": "open",
       "lastVerifiedAt": "2026-12-21",
@@ -7754,7 +7758,7 @@
       "cost": "AI캠퍼스 자부담 0원, 내일배움카드 필수",
       "caution": "개별 과정 최종 마감 및 KDT 자부담·휴학생 증빙을 기관에 확인. 운영기관 통합 홍보 공고는 12/10까지로 표기되어 기존 개별 마감과 상충; 실제 트랙별 마감은 기관 확인.",
       "uncertain": true,
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21",
       "sources": [
         {
@@ -7795,7 +7799,7 @@
       "cost": "무료, 내일배움카드 조건 미기재",
       "caution": "휴학 기간 및 재직/4대보험 상태 확인, QR 신청. 공식 상세 페이지 재접근 제한, 기존 일정은 재확인 필요.",
       "uncertain": true,
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21",
       "sources": [
         {
@@ -7865,7 +7869,7 @@
       "location": "경기 성남 판교 스타트업캠퍼스 3층",
       "mode": "offline",
       "cost": "자부담 0원, 내일배움카드 필요",
-      "caution": "공식 상세 재접근 제한, 운영기관 게재 공고에서 1/4·내일배움카드 발급 자격 재확인. 정확한 마감 시각 및 휴학생 선발 조건 확인.",
+      "caution": "공식 상세 재접근 제한, 운영기관 게재 공고에서 1/4·내일배움카드 발급 자격 재확인. 정확한 마감 시각 및 휴학생 선발 조건 확인. 이번 확인에서 기관의 상세 공고를 열지 못했습니다. 기존 공고에서 확인한 날짜는 수정하지 않았으며 최신 기한은 기관에 확인 필요합니다.",
       "uncertain": true,
       "status": "open",
       "lastVerifiedAt": "2026-12-18",
@@ -8077,7 +8081,7 @@
       "caution": "AI 보조 사용 공개 필요, 완전 AI 생성작 제한. 별도 등록 마감 확인.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-28",
       "sources": [
         {
           "label": "공식 모집·신청",
@@ -8106,7 +8110,7 @@
       "caution": "AI 활용 규칙 및 경품·별도 등록 마감 확인.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-28",
       "sources": [
         {
           "label": "공식 모집·신청",
@@ -8306,18 +8310,18 @@
         "product"
       ],
       "deadline": "2026-12-31",
-      "deadlineTime": "마감 시각 미공개(KST) · 모집 플랫폼 12/31까지",
+      "deadlineTime": "마감 시각 미공개(KST) · 운영진 모집 본문 12/31까지",
       "summary": "Python·자동화·AI 활용을 배우고 개인 웹사이트/데이터 분석 등 결과물을 구현하는 멘토·멘티형 동아리.",
       "eligibility": "서울권 대학생(휴학생·졸업유예 포함). 입문자는 멘티, 코딩 경험자는 멘토 지원.",
       "team": "개인 지원, 조 편성·팀 인원 확인 필요",
       "period": "조별 활동, 시간·장소 조율; 총 활동기간 확인 필요",
       "location": "서울권 스터디, 정확한 필수 모임 장소 확인 필요",
       "mode": "offline",
-      "cost": "입부 회비 3,000원",
+      "cost": "입부 회비 3,000원 · 보증금 미기재",
       "caution": "서울권 대학생 모집, 휴학생·졸업유예 포함. 멘토/멘티 구분 지원. Java/Spring, 프로젝트 코드리뷰·배포, 활동 세부일정은 확인 필요.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-12-24",
+      "lastVerifiedAt": "2026-12-28",
       "sources": [
         {
           "label": "공식 모집·신청",
@@ -8334,6 +8338,10 @@
         {
           "label": "운영진 12/10 새 모집 공고",
           "url": "https://www.inflearn.com/studies/1901045/%EB%8C%80%ED%95%99%EC%83%9D-%EC%97%B0%ED%95%A9-%EC%BD%94%EB%94%A9%EB%8F%99%EC%95%84%EB%A6%AC-code-on-%EC%8B%A0%EC%9E%85-%EB%B6%80%EC%9B%90-%EB%AA%A8%EC%A7%91"
+        },
+        {
+          "label": "운영진 모집·학적 안내",
+          "url": "https://linkareer.com/activity/372423"
         }
       ]
     },
@@ -8357,7 +8365,7 @@
       "cost": "회비·대관료 확인 필요",
       "caution": "지원 과정·필참 일정 및 코드리뷰와 스택 확인 필요. AI 활용 개인 프로젝트 중심. 이번 확인에서 공식 모집 원문을 다시 열 수 없어 최신 자격·일정 확인 필요. 공식 상세 페이지를 이번 조사에서 다시 확인하기 어려워 최신 일정과 자격 확인 필요.",
       "uncertain": true,
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-15",
       "sources": [
         {
@@ -8383,10 +8391,10 @@
       "location": "서울 강남·홍대·신도림 스터디룸",
       "mode": "offline",
       "cost": "회비 0원, 대관료 1/N",
-      "caution": "지원서→전화 인터뷰→조·요일 배정. 팀 서비스 배포·코드리뷰·백엔드 개발 활동 여부 확인 필요.",
+      "caution": "같은 3기 후속 모집글과 동일한 신청서를 사용하여 중복 항목을 보관 처리했습니다. 현재 안내는 원클릭 유니온 AI 서비스 제작 연합동아리 3기 항목에서 확인할 수 있습니다.",
       "uncertain": true,
-      "status": "open",
-      "lastVerifiedAt": "2026-12-21",
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-28",
       "sources": [
         {
           "label": "공식 모집·신청",
@@ -8459,7 +8467,7 @@
       "cost": "전액 국비 지원, 국민내일배움카드 필요",
       "caution": "교육센터 공식 과정과 기관 최신 모집 공고가 모두 12/21 마감을 안내한다. 휴학생은 고용24 잔여 수업연한 판단·개인 부담금·전일 출석 조건 확인 필요.",
       "uncertain": true,
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21",
       "sources": [
         {
@@ -8502,10 +8510,10 @@
       "location": "서울 마포구 월드컵북로 21 홍대입구 쌍용강북교육센터",
       "mode": "offline",
       "cost": "국비 최대 100%, 등록 공고 40만원 자부담(개인별 상이), 내일배움카드 확인",
-      "caution": "공식 과정은 12/28 개강, 신청 채널별 마감 상충(12/28 09:00 vs 1/6), 실제 최종 등록 및 카드·휴학생 조건 확인.",
+      "caution": "운영기관 온오프믹스 접수가 12/28 09:00에 마감됐습니다. 기관 상세는 이번 확인에서 불러오지 못했고 일부 재게시 사이트의 날짜가 달라 추가 접수는 확인 필요합니다.",
       "uncertain": true,
-      "status": "open",
-      "lastVerifiedAt": "2026-12-21",
+      "status": "closed",
+      "lastVerifiedAt": "2026-12-28",
       "sources": [
         {
           "label": "공식 모집·신청",
@@ -8546,7 +8554,7 @@
       "caution": "공식 규칙과 Devpost 헤더가 연장된 마감에 일치합니다. 신규 무료 API 크레딧 신청은 종료됐습니다. 수상 무관하게 API 연동 테스트 요건과 비용을 확인하세요.",
       "uncertain": true,
       "status": "open",
-      "lastVerifiedAt": "2026-12-26",
+      "lastVerifiedAt": "2026-12-28",
       "sources": [
         {
           "label": "공식 모집·신청",
@@ -8806,7 +8814,7 @@
           "url": "https://www.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21"
     },
     {
@@ -8843,7 +8851,7 @@
           "url": "https://www.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21"
     },
     {
@@ -8864,7 +8872,7 @@
       "team": "팀 프로젝트 320시간, 정원·팀 인원 확인 필요",
       "period": "2026.12.30~2027.05.20, 평일 09:30~18:30, 768시간",
       "cost": "국비 전액 지원 0원(17,424,000원), 카드 필수",
-      "caution": "운영기관 링크커리어 최신 모집 본문 12/28 기준; 공식 별도 페이지 접근 제한, 다른 홍보 채널 1/6·교육 종료일 차이. 서류→비대면 인터뷰→합격.",
+      "caution": "운영기관 링크커리어 최신 모집 본문 12/28 기준; 공식 별도 페이지 접근 제한, 다른 홍보 채널 1/6·교육 종료일 차이. 서류→비대면 인터뷰→합격. 공식 상세 페이지를 이번 확인에서 열지 못했습니다. 운영자 게시물에서 실제 접수 가능 여부 확인 필요.",
       "uncertain": true,
       "sources": [
         {
@@ -8958,7 +8966,7 @@
           "url": "https://linkareer.com/activity/370752"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21"
     },
     {
@@ -9022,7 +9030,7 @@
           "url": "https://docs.google.com/forms/d/e/1FAIpQLSfdIE7m_WIYQi6o0D4vkRuNOwHFhvp2gZBUts3_7rVtPijQPw/viewform"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21"
     },
     {
@@ -9157,7 +9165,7 @@
           "url": "https://icpc.global/regionals/finder/Online-Challenge"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-12"
     },
     {
@@ -9288,7 +9296,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-12"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "gddc-winter-game-jam-2027",
@@ -9316,7 +9324,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "wilderist-holiday-jam-2027",
@@ -9344,7 +9352,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "midwinter-mini-jam-2027",
@@ -9372,7 +9380,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "toy-box-jam-2027",
@@ -9400,7 +9408,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "wacky-whimsy-game-jam-2-2027",
@@ -9428,7 +9436,7 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "ocpc-hk-winter-online-2027",
@@ -9458,7 +9466,7 @@
           "url": "https://ocpc.camp/2027w/"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-15"
     },
     {
@@ -9790,7 +9798,7 @@
           "url": "https://m.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "uncertain": true,
       "lastVerifiedAt": "2026-12-21"
     },
@@ -9824,7 +9832,7 @@
       ],
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "gjf-robot-3d-print-2027",
@@ -9856,7 +9864,7 @@
       ],
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "amd-physical-ai-safety-zindi-2027",
@@ -9948,7 +9956,7 @@
       ],
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "beginners-jam-winter-2027",
@@ -9975,7 +9983,7 @@
       ],
       "status": "open",
       "uncertain": false,
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "frostbyte-jam-2-2027",
@@ -10002,7 +10010,7 @@
       ],
       "status": "open",
       "uncertain": false,
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "ssu-spartan-musclecamp-ai-data-2026",
@@ -10040,7 +10048,7 @@
           "url": "https://www.allforyoung.com/posts/91347"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "uncertain": true,
       "lastVerifiedAt": "2026-12-21"
     },
@@ -10059,9 +10067,9 @@
       "summary": "Raspberry Pi 5와 딥엑스 NPU에서 작동하는 영상 인식 또는 언어·시각언어 모델 기반 서비스를 만든다. 본선 50팀에 개발키트와 멘토링을 제공한다.",
       "eligibility": "국내외 대학 학부생·대학원생·휴학생·졸업예정자. 특정 대학이나 졸업예정 여부 제한 없이 지원 가능. 다른 학교 학생과 연합팀 가능.",
       "team": "개인 또는 최대 5명 팀, 중복 참가 불가",
-      "period": "2026.12.28 00:00 신청 시작, 2027.01.20 본선 발표, 3월 결과물 평가, 03.18 현장 시연·시상",
+      "period": "2026.12.28~2027.01.08 접수 · 1/20 본선 발표, 1/22~3/2 개발, 3/18 현장 심사·시상",
       "cost": "참가비 미기재. 본선 팀당 키트 1대 무상. 추가 부품은 팀이 준비. 총상금 4,000만 원.",
-      "caution": "현장 결선 장소 및 수상팀 필수 참석 범위는 추후 확인 필요. 세부 일정은 주최 측 안내 기준.",
+      "caution": "3/18 현장에서는 상위 8개 팀이 발표·실물 시연합니다. 개최 도시와 시상식 필수 참석 범위는 공식 안내에서 확인 필요.",
       "sources": [
         {
           "label": "공식 대회 안내",
@@ -10074,11 +10082,15 @@
         {
           "label": "딥엑스 뉴스룸",
           "url": "https://newsroom.deepx.ai/ko/news/deepx-npu-physical-ai-challenge-2027"
+        },
+        {
+          "label": "대회 FAQ·문의",
+          "url": "https://challenge.deepx.ai/2027/contact/"
         }
       ],
-      "status": "upcoming",
+      "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-28",
       "companyBenefit": "본선 진출팀에 개발키트와 현직 엔지니어 멘토링 제공. 수상팀에는 채용 연계 기회 제공."
     },
     {
@@ -10107,7 +10119,7 @@
       ],
       "status": "open",
       "uncertain": false,
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "oneclick-union-ai-3-2027",
@@ -10127,7 +10139,7 @@
       "team": "개인 신청 15명, 프로젝트 개인 또는 팀, 팀 상한 확인 필요",
       "period": "2027년 1월 시작, 평일 오후 90분. 기초 4회와 프로젝트 보통 4~6주.",
       "cost": "회비 0원, 스터디룸비 1/N. 보증금 안내 없음.",
-      "caution": "지원서→전화 면담→1/2 최종 발표. 배포·1:1 멘토링 안내, 코드 리뷰·Java/Spring 파트 및 필참 회차는 확인 필요.",
+      "caution": "지원서→전화 면담→1/2 최종 발표 안내. 예전 모집글과 같은 3기 신청서로 연결되며 정원 표기는 15명과 30명으로 달라 확인 필요. Java/Spring 활동, 코드 리뷰 및 필참 회차 확인 필요.",
       "sources": [
         {
           "label": "운영진 모집 공고",
@@ -10140,11 +10152,15 @@
         {
           "label": "운영진 커리큘럼",
           "url": "https://oneclick-link.vercel.app/"
+        },
+        {
+          "label": "동일 신청서가 연결된 운영진 공고",
+          "url": "https://linkareer.com/activity/355920"
         }
       ],
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "attention-ai-content-3-2027",
@@ -10202,7 +10218,7 @@
           "url": "https://linkareer.com/activity/370757"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "uncertain": true,
       "lastVerifiedAt": "2026-12-21"
     },
@@ -10232,7 +10248,7 @@
       ],
       "status": "open",
       "uncertain": false,
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "solo-development-new-year-14-2027",
@@ -10260,7 +10276,7 @@
       ],
       "status": "open",
       "uncertain": false,
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "games-for-change-student-jan-jam-2027",
@@ -10336,7 +10352,7 @@
       ],
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-28",
       "companyBenefit": "kt cloud 현직자 멘토링과 코드 리뷰 제공."
     },
     {
@@ -10381,7 +10397,7 @@
       ],
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-28",
       "companyBenefit": "kt cloud TECH UP 현직자 멘토링과 합동 프로젝트 제공."
     },
     {
@@ -10426,7 +10442,7 @@
       ],
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-28",
       "companyBenefit": "kt cloud TECH UP 현직자 멘토링과 합동 프로젝트 제공."
     },
     {
@@ -10471,7 +10487,7 @@
       ],
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-28",
       "companyBenefit": "kt cloud TECH UP 현직자 멘토링과 합동 프로젝트 제공."
     },
     {
@@ -10516,7 +10532,7 @@
       ],
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-28",
       "companyBenefit": "kt cloud TECH UP 현직자 멘토링과 합동 프로젝트 제공."
     },
     {
@@ -10548,7 +10564,7 @@
           "url": "https://www.ai-lounge.co.kr/support/352"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-21"
     },
     {
@@ -10586,7 +10602,7 @@
       ],
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-28",
       "companyBenefit": "우수 참가자에게 키움증권 체험형 인턴 기회 제공. 팀별 LLM 크레딧 지원."
     },
     {
@@ -10620,7 +10636,7 @@
       ],
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "raw-data-club-1-2027",
@@ -10761,7 +10777,7 @@
       ],
       "status": "open",
       "uncertain": true,
-      "lastVerifiedAt": "2026-12-21",
+      "lastVerifiedAt": "2026-12-28",
       "companyBenefit": "희망하는 중급 이수자는 협력 기업 인턴십 매칭에 지원 가능. 별도 선발."
     },
     {
@@ -10797,7 +10813,7 @@
           "url": "https://www.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "uncertain": true,
       "lastVerifiedAt": "2026-12-26",
       "companyBenefit": "수료생은 HDC랩스 채용 지원 시 가산점. 우수 수료생은 서류전형 면제 대상이며 세부 조건은 변경될 수 있음."
@@ -10833,7 +10849,7 @@
       ],
       "status": "open",
       "uncertain": false,
-      "lastVerifiedAt": "2026-12-21"
+      "lastVerifiedAt": "2026-12-28"
     },
     {
       "id": "easyloading-7-2027",
@@ -10894,7 +10910,7 @@
           "url": "https://global-fintech-2026.devpost.com/rules"
         }
       ],
-      "status": "open",
+      "status": "closed",
       "lastVerifiedAt": "2026-12-26"
     },
     {
@@ -10928,7 +10944,445 @@
         }
       ],
       "status": "open",
-      "lastVerifiedAt": "2026-12-26"
+      "lastVerifiedAt": "2026-12-28"
+    },
+    {
+      "status": "open",
+      "lastVerifiedAt": "2026-12-28",
+      "id": "krafton-jungle-sw-ai-14-2027",
+      "name": "크래프톤 정글 SW-AI Lab 14기",
+      "category": "bootcamp",
+      "fields": [
+        "web",
+        "ai"
+      ],
+      "summary": "컴퓨터과학 기초를 구현하고 AI 도구를 활용해 팀 소프트웨어 프로젝트를 완성하는 합숙 과정입니다.",
+      "eligibility": "개강 전일까지 국민내일배움카드 발급 가능, 최근 5년 KDT 참여 이력 없음, 합숙 전 일정 참여 가능. 대학·연령·졸업예정 별도 조건 미기재. 휴학 중에도 카드 발급과 전일 합숙이 가능하면 지원할 수 있으며, 카드 발급상 졸업까지 남은 수업연한 2년 미만 기준과 휴학 증빙은 개별 확인 필요.",
+      "deadline": "2027-01-17",
+      "deadlineTime": "마감 시각 미공개(KST)",
+      "location": "경기 용인시 처인구 영문로 55 크래프톤 정글 캠퍼스 · 합숙",
+      "mode": "offline",
+      "team": "개인 지원 · 교육 중 팀 프로젝트 인원 미공개",
+      "period": "2027.02.22~08.06 · 전일 합숙",
+      "cost": "KDT·국민내일배움카드 필수 · 공식 자부담 50만 원, 국비지원 97%",
+      "caution": "입학시험 1/18~24 제출 → 인터뷰 1/28~2/2 → 최종 발표 2/4. 타 교육·직장 병행 불가.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "크래프톤 공식 모집 일정",
+          "url": "https://jungle.krafton.com/schedule/swailab"
+        },
+        {
+          "label": "공식 과정·지원자격",
+          "url": "https://jungle.krafton.com/courses/swailab"
+        },
+        {
+          "label": "고용24 국민내일배움카드 발급 기준",
+          "url": "https://www.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
+        }
+      ]
+    },
+    {
+      "status": "open",
+      "lastVerifiedAt": "2026-12-28",
+      "id": "krafton-jungle-game-lab-7-2027",
+      "name": "크래프톤 정글 GAME Lab 7기",
+      "category": "bootcamp",
+      "fields": [
+        "web",
+        "product"
+      ],
+      "summary": "직군을 나눠 팀으로 게임을 기획·제작하고, 피드백을 반영해 작품을 완성하는 합숙 과정입니다.",
+      "eligibility": "개강 전일까지 국민내일배움카드 발급 가능, 최근 5년 KDT 참여 이력 없음, 합숙 전 일정 참여 가능. 대학·연령·졸업예정 별도 조건 미기재. 휴학 중에도 카드 발급과 전일 합숙이 가능하면 지원할 수 있으며, 카드 발급상 졸업까지 남은 수업연한 2년 미만 기준과 휴학 증빙은 개별 확인 필요.",
+      "deadline": "2027-01-17",
+      "deadlineTime": "마감 시각 미공개(KST)",
+      "location": "경기 용인시 처인구 영문로 55 크래프톤 정글 캠퍼스 · 합숙",
+      "mode": "offline",
+      "team": "개인 지원 · 교육 중 팀 프로젝트 인원 미공개",
+      "period": "2027.03.02~08.18 · 전일 합숙",
+      "cost": "KDT·국민내일배움카드 필수 · 공식 자부담 60만 원, 국비지원 97%",
+      "caution": "입학시험 1/23~24 → 인터뷰 2/3~5 → 최종 발표 2/11. 타 교육·직장 병행 불가.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "크래프톤 공식 모집 일정",
+          "url": "https://jungle.krafton.com/schedule/gamelab"
+        },
+        {
+          "label": "공식 과정·지원자격",
+          "url": "https://jungle.krafton.com/courses/gamelab"
+        },
+        {
+          "label": "고용24 국민내일배움카드 발급 기준",
+          "url": "https://www.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
+        }
+      ]
+    },
+    {
+      "status": "open",
+      "lastVerifiedAt": "2026-12-28",
+      "id": "krafton-jungle-game-tech-lab-5-2027",
+      "name": "크래프톤 정글 GAME TECH Lab 5기",
+      "category": "bootcamp",
+      "fields": [
+        "web",
+        "product"
+      ],
+      "summary": "게임 프로그래밍과 엔진 기술을 심화하고 팀으로 게임 프로젝트를 만드는 합숙 과정입니다.",
+      "eligibility": "개강 전일까지 국민내일배움카드 발급 가능, 최근 5년 KDT 참여 이력 없음, 합숙 전 일정 참여 가능. 대학·연령·졸업예정 별도 조건 미기재. 휴학 중에도 카드 발급과 전일 합숙이 가능하면 지원할 수 있으며, 카드 발급상 졸업까지 남은 수업연한 2년 미만 기준과 휴학 증빙은 개별 확인 필요.",
+      "deadline": "2027-01-17",
+      "deadlineTime": "마감 시각 미공개(KST)",
+      "location": "경기 용인시 처인구 영문로 55 크래프톤 정글 캠퍼스 · 합숙",
+      "mode": "offline",
+      "team": "개인 지원 · 교육 중 팀 프로젝트 인원 미공개",
+      "period": "2027.03.02~08.18 · 전일 합숙",
+      "cost": "KDT·국민내일배움카드 필수 · 공식 자부담 60만 원, 국비지원 97%",
+      "caution": "입학시험 1/30 → 인터뷰 2/11~16 → 최종 발표 2/18. 타 교육·직장 병행 불가. 시험의 기술 요구 사항은 과정 안내 확인.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "크래프톤 공식 모집 일정",
+          "url": "https://jungle.krafton.com/schedule/gametechlab"
+        },
+        {
+          "label": "공식 과정·지원자격",
+          "url": "https://jungle.krafton.com/courses/gametechlab"
+        },
+        {
+          "label": "고용24 국민내일배움카드 발급 기준",
+          "url": "https://www.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
+        }
+      ]
+    },
+    {
+      "status": "open",
+      "lastVerifiedAt": "2026-12-28",
+      "id": "codeit-founder-20270211",
+      "name": "코드잇 스프린트 · IT 서비스 창업 (2/11 개강)",
+      "category": "bootcamp",
+      "fields": [
+        "product",
+        "web",
+        "ai"
+      ],
+      "summary": "AI 도구로 웹 서비스 MVP를 만들고 사업 가설 검증과 제품 출시를 경험하는 과정입니다.",
+      "eligibility": "국민내일배움카드 및 KDT 참여 가능, 전일 출석 가능. 학교·전공·졸업예정 제한 별도 미기재. 휴학생은 잔여 수업연한 2년 미만 기준과 개인별 카드 발급 요건 확인 필요.",
+      "deadline": "2027-02-04",
+      "deadlineTime": "마감 시각 미공개(KST) · 선착순 조기마감 가능",
+      "location": "한국 내 실시간 온라인",
+      "mode": "online",
+      "team": "개인 지원 · 교육 중 팀 프로젝트 인원 미공개",
+      "period": "2027.02.11~08.26 · 평일 09:00~19:00",
+      "cost": "KDT·국민내일배움카드 필요 · 일반 자부담 60만 원, 면제 조건은 개인별 확인",
+      "caution": "해외 체류 중 수강 불가. 온라인 전일 출석과 카드 발급 여부 확인 필요.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "코드잇 공식 모집·신청",
+          "url": "https://sprint.codeit.kr/track/it-founder"
+        },
+        {
+          "label": "고용24 국민내일배움카드 발급 기준",
+          "url": "https://www.work24.go.kr/hr/h/a/1100/selectIssuGudn.do"
+        }
+      ]
+    },
+    {
+      "status": "open",
+      "lastVerifiedAt": "2026-12-28",
+      "id": "cau-ai-startup-hackathon-2027",
+      "name": "중앙대학교 CAU AI 창업 해커톤",
+      "category": "hackathon",
+      "fields": [
+        "ai",
+        "web",
+        "product"
+      ],
+      "summary": "AI로 일상·산업의 문제를 해결하는 아이디어를 팀으로 구현하고 중앙대에서 MVP와 발표를 완성합니다.",
+      "eligibility": "AI 관련 전공 대학(원)생, AI 아이디어를 가진 예비·초기 창업가 또는 AI 기업 종사자. 중앙대 소속 제한은 공고에 없으며 컴퓨터공학의 관련 전공 인정 범위와 휴학생 자격은 확인 필요.",
+      "deadline": "2027-01-03",
+      "deadlineTime": "23:59 KST · 운영사 접수 공고 기준, Dev Event는 23:30 표시",
+      "location": "필수 사전교육 Zoom · 본행사 서울 동작구 중앙대 102관 11층 세미나실",
+      "mode": "hybrid",
+      "team": "온라인 신청 후 사전교육에서 팀 매칭 · 팀 인원 확인 필요",
+      "period": "1/5·1/7 18:00~21:00 사전교육 필수 · 1/9~1/10 현장",
+      "cost": "무료 · AI 크레딧, 식사 및 다과 제공",
+      "caution": "접수 폼의 마감 시각은 확인되지 않아 두 안내 시간이 다릅니다. 필수 사전교육 2회 참석 필요.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "운영사 모집 공고",
+          "url": "https://www.onoffmix.com/event/355547"
+        },
+        {
+          "label": "공식 신청서",
+          "url": "https://forms.gle/1FFpjPvKxya1V4q1A"
+        },
+        {
+          "label": "일정 보완 자료",
+          "url": "https://devevent.app/event/detail/3725"
+        }
+      ]
+    },
+    {
+      "status": "open",
+      "lastVerifiedAt": "2026-12-28",
+      "id": "elite-coders-winter-of-code-2027",
+      "name": "Elite Coders Winter of Code · 오픈소스 기여 경진대회",
+      "category": "contest",
+      "fields": [
+        "web",
+        "product"
+      ],
+      "summary": "오픈소스 프로젝트 관리자 또는 기여자로 참가합니다. 기존 저장소의 이슈를 맡고 풀 리퀘스트를 올려 실제 리뷰를 받을 수 있습니다.",
+      "eligibility": "전 세계 개발자·학생·입문자. 한국에서 참가 가능하며 학적·학교·졸업 요건이 없어 휴학생 가능. Devpost 안내의 거주국 성년 요건 적용.",
+      "deadline": "2027-01-01",
+      "deadlineTime": "07:00 KST (12/31 17:00 EST) · Devpost 등록·프로젝트 접수 기준",
+      "location": "Devpost·GitHub 온라인 · 해외 방문 일정 공고에 없음",
+      "mode": "online",
+      "team": "개인 등록 후 기여 저장소 선택 또는 관리자로 저장소 신청 · 팀 상한 확인 필요",
+      "period": "2027.01.15 기여 시작 · 완료일은 추후 공지",
+      "cost": "참가비 별도 명시 없음",
+      "caution": "기여자 온보딩 일정과 프로젝트별 기술 스택은 주최자가 별도 공지합니다.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "공식 참가 접수",
+          "url": "https://ecwoc.devpost.com/"
+        },
+        {
+          "label": "공식 규칙",
+          "url": "https://ecwoc.devpost.com/rules"
+        },
+        {
+          "label": "공식 일정",
+          "url": "https://ecwoc.devpost.com/details/dates"
+        }
+      ]
+    },
+    {
+      "status": "open",
+      "lastVerifiedAt": "2026-12-28",
+      "id": "nebius-ai-builder-hackathon-2027",
+      "name": "Nebius AI Builder Hackathon · NVIDIA 가속 컴퓨팅",
+      "category": "hackathon",
+      "fields": [
+        "ai",
+        "cloud",
+        "web"
+      ],
+      "summary": "Nebius AI Cloud 또는 Token Factory로 AI 서비스를 만들어 실제로 실행·배포하고 데모를 제출하는 글로벌 해커톤입니다.",
+      "eligibility": "한국을 포함한 공식 참가국 거주 성인, 개인·팀·법인 가능. 학교·학적·졸업 조건이 없어 휴학생 가능. 팀원 전원이 자격을 충족해야 합니다.",
+      "deadline": "2027-03-12",
+      "deadlineTime": "05:00 KST (3/11 12:00 PST) · 등록·작품 제출",
+      "location": "Devpost 온라인 · 시상 별도 방문 요건 미기재",
+      "mode": "online",
+      "team": "개인 또는 자격 충족 팀·기관 · 팀 상한 공고에 미기재",
+      "period": "2026.12.19 03:00~2027.03.12 05:00 KST 작품 접수",
+      "cost": "참가비 없음 · 공식 안내에 따른 Nebius 사용 크레딧 제공",
+      "caution": "프로젝트가 Nebius 서비스에서 실행되거나 Token Factory API를 사용해야 합니다. 추가 크레딧은 별도 심사.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "Devpost 공식 참가 접수",
+          "url": "https://nebiusaibuilderhackathon.devpost.com/"
+        },
+        {
+          "label": "공식 규칙 및 한국 거주 자격",
+          "url": "https://nebiusaibuilderhackathon.devpost.com/rules"
+        }
+      ]
+    },
+    {
+      "status": "open",
+      "lastVerifiedAt": "2026-12-28",
+      "id": "speed-demon-2-2027",
+      "name": "Speed Demon II · Golden Gate Grand Prix 온라인 해커톤",
+      "category": "hackathon",
+      "fields": [
+        "web",
+        "product"
+      ],
+      "summary": "Lua·Perl·Tcl 등 언어의 제한된 런타임에서 4개 트랙의 코드 실행 성능을 높이는 온라인 대회입니다. 결과를 브라우저 레이스로 공개합니다.",
+      "eligibility": "만 18세 이상 전 세계 참가자. 한국 참가 가능. 소속 대학·학적·졸업 요건이 없어 휴학생 가능.",
+      "deadline": "2027-01-29",
+      "deadlineTime": "23:59 KST · Dev Event 접수 안내, 공식 별도 마감 시각 미공개",
+      "location": "전 과정 온라인 · 해외 방문 없음",
+      "mode": "online",
+      "team": "개인 또는 최대 4인",
+      "period": "2027.01.30 00:00~02.02 00:00 KST · 하루 연습 및 48시간 본행사",
+      "cost": "무료",
+      "caution": "주최 사이트는 행사 시작 시각을 공지하며 별도 등록 시각은 확인 필요. 주최 측 GitHub 템플릿과 읽기 전용 GitHub 앱 사용.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "Hackathon Raptors 공식 안내·신청",
+          "url": "https://speeddemon.dev/2027/online-hackathon/"
+        },
+        {
+          "label": "한국시간 접수 안내",
+          "url": "https://devevent.app/event/detail/3701"
+        }
+      ]
+    },
+    {
+      "status": "open",
+      "lastVerifiedAt": "2026-12-28",
+      "id": "defold-gamemaker-jam-2027",
+      "name": "Defold × GameMaker Jam",
+      "category": "hackathon",
+      "fields": [
+        "web",
+        "product"
+      ],
+      "summary": "공개 주제에 맞춰 Defold 또는 GameMaker로 게임을 제작해 itch.io에 올립니다. 두 엔진 부문을 각각 심사합니다.",
+      "eligibility": "만 13세 이상, 초보·경력자 누구나. 한국 참가나 학교·학적·졸업 제한이 공고에 없어 휴학생 가능. 더 어린 참가자는 보호자 경유.",
+      "deadline": "2027-02-01",
+      "deadlineTime": "07:59 KST (07:59:59 종료, 1/31 22:59:59 UTC)",
+      "location": "itch.io 온라인 제출 및 심사 · 필수 방문 일정 미기재",
+      "mode": "online",
+      "team": "개인 또는 팀 · 공식 인원 제한 없음",
+      "period": "2027.01.18 21:00~02.01 07:59:59 KST 작품 제출 · 이후 온라인 투표",
+      "cost": "참가비 별도 명시 없음",
+      "caution": "작품에 사용한 엔진을 표시해야 합니다. 접수는 사전 가입 가능, 제작물 제출은 기간 중 가능.",
+      "uncertain": false,
+      "sources": [
+        {
+          "label": "공동 주최 공식 규칙·접수",
+          "url": "https://itch.io/jam/defold-gamemaker-jam"
+        }
+      ]
+    },
+    {
+      "status": "open",
+      "lastVerifiedAt": "2026-12-28",
+      "id": "vibegame-ai-game-jam-1-2027",
+      "name": "VibeGame AI Game Jam 1회",
+      "category": "hackathon",
+      "fields": [
+        "ai",
+        "web",
+        "product"
+      ],
+      "summary": "72시간 동안 플레이 가능한 게임을 만들어 itch.io에 공개하고 온라인 투표를 받습니다. AI 도구 이용은 선택입니다.",
+      "eligibility": "초보·경력자 누구나. 한국 또는 학적·학교·졸업·연령 제한이 공고에 없어 휴학생 가능. 공식 진행 언어 영어.",
+      "deadline": "2027-01-18",
+      "deadlineTime": "02:00 KST (1/17 17:00 UTC) · 작품 제출",
+      "location": "itch.io 온라인 제출 및 심사 · 방문 일정 미기재",
+      "mode": "online",
+      "team": "개인 또는 최대 3인",
+      "period": "2027.01.15 02:00~01.18 02:00 KST 제작·제출, 이후 투표",
+      "cost": "무료",
+      "caution": "사전 가입 가능. 상금·상품은 확정되는 경우 별도 공지.",
+      "uncertain": false,
+      "sources": [
+        {
+          "label": "주최자 공식 공고·접수",
+          "url": "https://itch.io/jam/vibegame-ai-game-jam-1"
+        }
+      ]
+    },
+    {
+      "status": "open",
+      "lastVerifiedAt": "2026-12-28",
+      "id": "swyp-web-17-2027",
+      "name": "스위프 웹 17기 · 팀 웹서비스 출시",
+      "category": "club",
+      "fields": [
+        "web",
+        "product",
+        "ai"
+      ],
+      "summary": "PM·디자이너·프론트엔드·백엔드가 팀을 이루어 웹 서비스를 배포한 뒤 실사용자 피드백으로 개선합니다. 온라인 리뷰데이와 데모데이가 있습니다.",
+      "eligibility": "직군별 지원, 경험이 적어도 지원 가능. 공고에 학교·거주지·연령·학년·졸업 요건은 명시되지 않았으며 휴학생 허용의 명문과 Java/Spring 사용 가능 여부는 확인 필요.",
+      "deadline": "2027-01-10",
+      "deadlineTime": "마감 시각 미공개(KST)",
+      "location": "온라인 협업·목 21:00 리뷰데이, 오프라인 행사 있음 · 대면 장소 확인 필요",
+      "mode": "hybrid",
+      "team": "개인 신청 후 조 편성 · 행사에 팀당 최소 4명 참석, 전체 팀 인원 확인 필요",
+      "period": "1/11 합격 발표·팀빌딩, 1/18~2/28 제작, 3/1~3/12 개선, 3/13 데모데이·네트워킹",
+      "cost": "선납 249,000원, 수료 시 현금 리워드 150,000원(세전 안내) · AI 구독 별도",
+      "caution": "URL 배포·리뷰데이·실사용자 피드백 반영·팀 단위 행사 참석이 수료 조건. 세부 선발과 코드 리뷰 운영 방식, 지정 기술스택 확인 필요.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "운영사 공식 안내·신청",
+          "url": "https://swyp.im/web"
+        },
+        {
+          "label": "운영사 모집 일정·직군 안내",
+          "url": "https://linkareer.com/activity/373316"
+        }
+      ]
+    },
+    {
+      "status": "open",
+      "lastVerifiedAt": "2026-12-28",
+      "id": "bdai-data-team-10-2027",
+      "name": "BDAI 10기 학회 운영진 · 데이터팀",
+      "category": "club",
+      "fields": [
+        "ai",
+        "product",
+        "web"
+      ],
+      "summary": "빅데이터 학회 운영진으로 데이터를 수집·정제하고, 학회 지표 분석과 BI 대시보드·데이터 프로젝트 운영을 경험합니다.",
+      "eligibility": "전국 대학생·휴학생·졸업생 지원 가능. 서울권 주요 대면 행사 참가 필요. 학교·학년 제한 미기재.",
+      "deadline": "2027-01-08",
+      "deadlineTime": "23:59 KST · 서류",
+      "location": "온라인 중심 · 서울권 대면 OT·발대식·중간보고·수료식",
+      "mode": "hybrid",
+      "team": "개인 지원 · 데이터팀 운영진 인원 미공개",
+      "period": "2027년 2월 중순~8월 말 · 매주 월요일 22:00 전체 온라인 회의(시험 기간 휴회)",
+      "cost": "별도 회비·보증금 확인 필요",
+      "caution": "BDAI LMS 지원서 제출 → 데이터팀 면접 1/19~24. 일반 학회원과 별도의 운영진 모집입니다. 코드 리뷰 및 서비스 배포 여부 확인 필요.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "BDAI 공식 운영진 안내",
+          "url": "https://bdai.co.kr/team/"
+        },
+        {
+          "label": "학회 게시 데이터팀 공고",
+          "url": "https://linkareer.com/activity/370927"
+        },
+        {
+          "label": "학회 게시 학적·필참 조건",
+          "url": "https://linkareer.com/activity/370911"
+        }
+      ]
+    },
+    {
+      "status": "open",
+      "lastVerifiedAt": "2026-12-28",
+      "id": "games-for-change-student-challenge-2027",
+      "name": "Games for Change Student Challenge 2027 · 국제 게임 공모전",
+      "category": "contest",
+      "fields": [
+        "web",
+        "product"
+      ],
+      "summary": "소속감·환경·과학 등의 사회문제를 주제로 새 게임, 디자인, 트레일러를 만들어 온라인으로 제출하는 국제 공모전입니다.",
+      "eligibility": "전 세계 만 8~25세 지원, 만 19~25세는 Expert 부문. 한국 지원 가능. 공고에 학교·학년 제한은 없으나 휴학생의 학생 증빙 요구 여부는 세부 규칙 확인 필요.",
+      "deadline": "2027-03-30",
+      "deadlineTime": "15:59 KST (3/29 23:59 PDT) · 작품 제출",
+      "location": "온라인 작품 제출·심사 · 수상자 후속 행사 참석 조건 확인 필요",
+      "mode": "online",
+      "team": "개인·팀 응모 가능 · 종목별 팀 인원 규칙 확인 필요",
+      "period": "접수 중~2027.03.30 15:59 KST, 5월 결과 안내",
+      "cost": "공식 접수 페이지에 참가비 별도 명시 없음",
+      "caution": "별도 1월 게임잼과 독립적으로 접수하는 본 공모전입니다. Expert 부문의 세부 학적 요건과 출품 종목별 규칙 확인 필요.",
+      "uncertain": true,
+      "sources": [
+        {
+          "label": "Games for Change 공식 공고",
+          "url": "https://learn.gamesforchange.org/student-challenge/competition"
+        },
+        {
+          "label": "공식 접수 시스템",
+          "url": "https://g4cstudentchallenge.secure-platform.com/a/organizations/main/home"
+        }
+      ]
     }
   ],
   "updateMode": "scheduled",
@@ -10938,8 +11392,16 @@
     "timeZone": "Asia/Seoul",
     "anchorAt": "2026-11-06T09:00:00+09:00"
   },
-  "lastResearchAt": "2026-12-26T05:22:40.277Z",
+  "lastResearchAt": "2026-12-28T00:13:34.637Z",
   "updateHistory": [
+    {
+      "date": "2026-12-28",
+      "kind": "research",
+      "summary": "신규 13개 · 변경 14개 · 모집 종료 38개. 크래프톤 정글 3개 과정과 스위프 웹 17기 등을 추가하고, 코드잇 5개 과정과 NEXMUSE 마감 변경 및 딥엑스 접수 개시를 반영했습니다.",
+      "added": 13,
+      "changed": 14,
+      "closed": 38
+    },
     {
       "date": "2026-12-26",
       "kind": "research",
